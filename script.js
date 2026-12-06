@@ -18,7 +18,7 @@ async function getForecast() {
     const response = await fetch(url);
 
     if(!response.ok) {
-        statusText,textContent = `Unable to get the forecast (${response.status}). Try days 1 to 16`;
+        statusText.textContent = `Unable to get the forecast (${response.status}). Try days 1 to 16`;
         return;
     }
 
